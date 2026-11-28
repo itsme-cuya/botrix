@@ -1,146 +1,165 @@
 <div align="center">
 
-<img src="assets/botrix-banner.svg" alt="BOTRIX — Android WhatsApp Automation" width="100%" />
+<img src="assets/botrix-banner.svg" alt="BOTRIX Android WhatsApp Automation" width="100%" />
 
-[![Platform](https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white)](https://www.android.com/)
-[![Distribution](https://img.shields.io/badge/distribution-GitHub%20Releases-7C5CFC?logo=github)](https://github.com/itsme-cuya/botrix/releases)
-[![Status](https://img.shields.io/badge/status-preparing%20public%20release-orange)](https://github.com/itsme-cuya/botrix)
+<img src="https://img.shields.io/badge/ANDROID-Automation-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+<img src="https://img.shields.io/badge/WHATSAPP-Connected-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+<img src="https://img.shields.io/badge/BOTRIX-Official%20Project-172A24?style=for-the-badge&logo=github&logoColor=white" />
 
-**Otomatisasi WhatsApp berbasis Android, dengan kontrol langsung dari perangkat.**
+### ⚡ Otomatisasi WhatsApp dari Android.
 
-[Unduh BOTRIX](https://github.com/itsme-cuya/botrix/releases) · [Panduan penggunaan](#cara-menggunakan) · [Laporkan masalah](https://github.com/itsme-cuya/botrix/issues)
+Kelola bot, atur fitur, dan pantau aktivitas melalui aplikasi BOTRIX dan dashboard lokal.
+
+[🚀 UNDUH BOTRIX](https://github.com/itsme-cuya/botrix/releases) · [📖 Panduan](#-cara-menggunakan) · [🐞 Bantuan](https://github.com/itsme-cuya/botrix/issues)
 
 </div>
 
 ---
 
-## Tentang BOTRIX
+## ✨ Kenalan dengan BOTRIX
 
-**BOTRIX** adalah proyek aplikasi Android untuk membantu menjalankan otomatisasi WhatsApp dari perangkat Android. Repository ini merupakan **halaman distribusi publik**: informasi produk, panduan instalasi, catatan rilis, dan tautan unduhan resmi akan dipusatkan di sini.
+BOTRIX adalah proyek aplikasi Android independen untuk membantu pengelolaan bot WhatsApp. Fitur yang tersedia mengikuti versi aplikasi yang benar-benar diterbitkan.
 
-Kode sumber dan proses pengembangan dikelola secara terpisah. Ketersediaan fitur mengikuti versi aplikasi yang benar-benar diterbitkan pada halaman Releases.
+<div align="center">
+<img src="assets/botrix-whatsapp-flow.svg" alt="Ilustrasi alur chat WhatsApp ke dashboard BOTRIX" width="96%" />
+<sub>Ilustrasi alur penggunaan dengan animasi aksen — bukan screenshot aplikasi.</sub>
+</div>
 
-## Fitur dan area aplikasi
+## 🌟 Area fitur
 
-| Area | Keterangan | Ketersediaan |
+| Fitur | Kegunaan | Status |
 |---|---|---|
-| Otomatisasi WhatsApp | Menjalankan fungsi otomatisasi melalui aplikasi Android | Mengikuti versi rilis |
-| Pengelolaan akun | Pengaturan akun yang tersedia di aplikasi | Mengikuti versi rilis |
-| Informasi aplikasi | Menampilkan pengumuman dan informasi BOTRIX | Bertahap |
-| Notifikasi pembaruan | Informasi versi dan pembaruan aplikasi | Dalam penyempurnaan |
-| Backup & pemulihan | Perlindungan dan pemulihan data aplikasi | Periksa catatan versi |
+| 🤖 Otomatisasi WhatsApp | Fungsi bot sesuai versi aplikasi | Mengikuti versi rilis |
+| 🎛️ Dashboard lokal | Ringkasan bot dan pengaturan saklar fitur | Build dengan modul dashboard |
+| 📬 Tujuan pesan | Penerusan ke pribadi, nomor, atau grup | Mengikuti versi rilis |
+| 👥 Multi-akun | Pengelolaan akun yang didukung | Mengikuti versi rilis |
+| 📢 Informasi BOTRIX | Pengumuman dan informasi aplikasi | Bertahap |
+| 🔐 Backup & restore | Menjaga dan memulihkan data | Periksa catatan versi |
+| 🔄 Pembaruan | Informasi versi dan update | Dalam penyempurnaan |
 
-> Tabel ini menjelaskan area produk, bukan jaminan bahwa seluruh fitur sudah tersedia pada build publik. Selalu periksa changelog untuk fitur yang sudah dirilis.
+> Status fitur tidak selalu sama di setiap build. Periksa changelog rilis untuk memastikan fitur yang sudah tersedia.
 
-## Unduhan resmi
+## 📲 Cara menggunakan
+
+### 1. Unduh dan pasang
+
+Buka [GitHub Releases](https://github.com/itsme-cuya/botrix/releases), pilih versi stabil terbaru, unduh APK yang dilampirkan, lalu ikuti petunjuk instalasi Android.
 
 <div align="center">
 
-### Unduh hanya dari GitHub BOTRIX
-
-[![GitHub Releases](https://img.shields.io/badge/BUKA%20HALAMAN%20UNDUHAN-GitHub%20Releases-24292f?style=for-the-badge&logo=github)](https://github.com/itsme-cuya/botrix/releases)
+[![Download BOTRIX](https://img.shields.io/badge/⬇️%20DOWNLOAD-GitHub%20Releases-176B45?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsme-cuya/botrix/releases)
 
 </div>
 
-**Status:** rilis publik sedang dipersiapkan. Jika halaman Releases belum menyediakan APK, berarti belum ada paket publik yang dinyatakan siap. Jangan mengunduh APK dari tautan tidak resmi, mirror, atau kiriman pihak lain.
+**Belum ada APK di halaman Releases?** Berarti rilis publik belum tersedia. Hindari APK dari mirror atau sumber yang tidak dapat diverifikasi.
 
-Setiap rilis resmi seharusnya menyertakan:
-- Nomor versi dan catatan perubahan.
-- File APK yang diterbitkan oleh repository ini.
-- Informasi integritas/verifikasi apabila disediakan pada rilis tersebut.
-- Persyaratan versi Android dan petunjuk pembaruan.
+### 2. Hubungkan WhatsApp
 
-## Persyaratan
+Buka BOTRIX dan ikuti proses konfigurasi/penautan yang ditampilkan aplikasi. Jangan pernah membagikan OTP, QR, atau kode penautan kepada orang lain.
 
-- Perangkat Android yang memenuhi persyaratan versi pada catatan rilis.
-- WhatsApp resmi yang aktif untuk proses penautan/penggunaan yang didukung.
-- Koneksi internet untuk fungsi yang memerlukannya.
-- Ruang penyimpanan yang cukup untuk aplikasi dan data.
+### 3. Contoh perintah chat WhatsApp
 
-Persyaratan minimum yang pasti akan dicantumkan pada halaman rilis setelah build publik final tersedia.
+Perintah dashboard yang sudah diverifikasi pada source BOTRIX:
 
-## Cara menggunakan
+<div align="center">
 
-### 1. Unduh aplikasi
-Buka [GitHub Releases](https://github.com/itsme-cuya/botrix/releases), pilih rilis stabil terbaru, lalu unduh APK yang dilampirkan pada rilis tersebut. Jika belum ada APK, tunggu pengumuman rilis resmi.
+<code style="font-size:1.4em">#dasbor</code>
 
-### 2. Pasang BOTRIX
-Buka file APK yang diunduh dan ikuti instruksi Android. Jika Android meminta izin memasang aplikasi dari sumber tersebut, aktifkan izin hanya untuk aplikasi/file manager yang sedang digunakan, lalu nonaktifkan kembali setelah instalasi bila tidak diperlukan.
+**Kirim pesan <code>#dasbor</code> ke chat WhatsApp bot BOTRIX.**
 
-### 3. Buka dan lakukan konfigurasi awal
-Jalankan BOTRIX, baca informasi awal, kemudian ikuti petunjuk dan izin yang ditampilkan aplikasi. Berikan hanya izin yang diperlukan untuk fitur yang ingin digunakan.
+</div>
 
-### 4. Hubungkan WhatsApp
-Jika versi aplikasi menyediakan proses penautan WhatsApp, ikuti instruksi di layar dan selesaikan penautan melalui mekanisme resmi WhatsApp. Jangan membagikan kode verifikasi, QR, atau akses akun kepada orang lain.
+Langkah berikutnya:
 
-### 5. Atur dan jalankan fitur
-Periksa pengaturan tiap fitur sebelum mengaktifkannya. Uji terlebih dahulu dengan skenario sederhana dan pantau hasilnya dari aplikasi.
+1. Buka chat dengan akun WhatsApp bot yang sudah terhubung.
+2. Kirim <code>#dasbor</code>.
+3. BOTRIX akan menampilkan alamat dashboard lokal dan token akses.
+4. Buka browser **di HP Android yang sama** dengan BOTRIX.
+5. Masukkan alamat lokal yang diberikan dan gunakan token akses tersebut.
 
-### 6. Perbarui dengan aman
-Sebelum memperbarui BOTRIX:
+<details>
+<summary><strong>Contoh alur chat</strong></summary>
+
+| Pengguna | Pesan |
+|---|---|
+| Kamu | <code>#dasbor</code> |
+| BOTRIX | Menampilkan alamat dashboard lokal dan token akses |
+
+Setelah itu, buka dashboard dari browser HP yang menjalankan BOTRIX.
+
+</details>
+
+⚠️ **Keamanan dashboard:** secara default port dashboard adalah <code>3900</code> (dapat diubah di konfigurasi). Server hanya mendengarkan <code>127.0.0.1</code>, jadi dashboard dibuka dari perangkat yang sama, bukan perangkat lain. Jangan bagikan token dashboard.
+
+**Catatan:** <code>#dasbor</code> adalah perintah yang sudah diverifikasi. Kami tidak mencantumkan contoh command lain sebagai command bawaan sebelum daftar perintah versi rilis final dikonfirmasi.
+
+### 4. Atur BOTRIX
+
+Gunakan dashboard untuk melihat ringkasan bot, mengatur saklar fitur yang tersedia, serta menentukan tujuan penerusan pesan (pribadi, nomor, atau grup). Pilihan yang muncul bergantung pada versi dan konfigurasi aplikasi.
+
+## 🧰 Persyaratan
+
+- 📱 Android yang memenuhi persyaratan pada catatan rilis.
+- 💬 WhatsApp aktif untuk fungsi yang didukung.
+- 🌐 Internet untuk fitur yang memerlukannya.
+- 💾 Ruang penyimpanan yang cukup.
+- 🔒 Kendali atas akun WhatsApp dan perangkat.
+
+## 🔄 Update dengan aman
+
 1. Baca changelog versi tujuan.
-2. Buat backup melalui mekanisme yang tersedia di versi aplikasi.
-3. Unduh APK hanya dari repository resmi ini.
-4. Pastikan informasi versi dan integritas cocok dengan catatan rilis.
-5. Pasang pembaruan dan periksa fungsi utama setelah selesai.
+2. Buat backup melalui fitur yang tersedia.
+3. Unduh APK dari [GitHub Releases resmi](https://github.com/itsme-cuya/botrix/releases).
+4. Verifikasi versi/integritas jika informasinya disediakan.
+5. Pasang pembaruan dan periksa fungsi utama.
 
-**Penting:** jangan menghapus data aplikasi atau mencopot pemasangan untuk melakukan pembaruan rutin kecuali instruksi rilis secara eksplisit menyatakan demikian dan backup sudah diverifikasi.
+Jangan hapus data aplikasi atau uninstall untuk update rutin kecuali instruksi rilis mengharuskannya dan backup sudah diverifikasi.
 
-## Keamanan dan privasi
+## 🛡️ Keamanan & privasi
 
-- Gunakan APK yang berasal dari [repository resmi BOTRIX](https://github.com/itsme-cuya/botrix/releases).
-- Jangan pernah membagikan password, kode OTP, kode penautan, atau backup sensitif.
-- Simpan backup di lokasi yang aman dan kendalikan siapa yang dapat mengaksesnya.
-- Tinjau izin Android dan cabut izin yang tidak lagi diperlukan.
-- Hindari memasang APK yang dimodifikasi atau tidak memiliki asal-usul jelas.
+- ✅ Unduh hanya dari repository resmi BOTRIX.
+- 🔑 Jangan bagikan password, OTP, QR, kode penautan, atau token dashboard.
+- 💾 Simpan backup di tempat aman.
+- 🔍 Tinjau izin Android secara berkala.
+- 🚫 Hindari APK modifikasi.
+- 🧹 Sanitasi log sebelum mengirim laporan bug.
 
-## Bantuan, bug, dan masukan
+Jangan unggah database WhatsApp, backup pribadi, keystore, private key, atau kredensial ke issue publik.
 
-Menemukan bug atau ingin mengusulkan perbaikan? Buat laporan melalui [GitHub Issues](https://github.com/itsme-cuya/botrix/issues). Sertakan:
-- Versi BOTRIX dan versi Android.
-- Model perangkat (jika relevan).
-- Langkah untuk mengulangi masalah.
-- Hasil yang diharapkan dan hasil yang terjadi.
-- Log yang sudah disanitasi; hapus nomor telepon, token, kode, dan data pribadi.
+## 🆘 Bantuan & FAQ
 
-Jangan unggah database WhatsApp, file backup pribadi, keystore, private key, atau kredensial ke issue publik.
-
-## FAQ
-
-<details>
-<summary><strong>Apakah BOTRIX sudah bisa diunduh?</strong></summary>
-
-Rilis publik sedang dipersiapkan. Periksa [halaman Releases](https://github.com/itsme-cuya/botrix/releases). Jika belum ada APK resmi, jangan gunakan file dari sumber lain.
-</details>
-
-<details>
-<summary><strong>Di mana mendapatkan pembaruan?</strong></summary>
-
-Pembaruan resmi akan diumumkan dan dibagikan melalui [GitHub Releases](https://github.com/itsme-cuya/botrix/releases).
-</details>
+Laporkan bug melalui [GitHub Issues](https://github.com/itsme-cuya/botrix/issues). Sertakan versi BOTRIX, Android, model perangkat, langkah reproduksi, dan log yang sudah disanitasi.
 
 <details>
 <summary><strong>Apakah BOTRIX aplikasi resmi WhatsApp?</strong></summary>
 
-Bukan. BOTRIX adalah proyek independen dan tidak berafiliasi dengan, didukung oleh, atau disponsori oleh WhatsApp maupun Meta.
+Bukan. BOTRIX adalah proyek independen dan tidak berafiliasi dengan, didukung oleh, atau disponsori WhatsApp maupun Meta Platforms, Inc.
 </details>
 
-## Tautan
+<details>
+<summary><strong>Di mana mengunduh pembaruan?</strong></summary>
 
-| Tujuan | Tautan |
-|---|---|
-| Repository publik | [itsme-cuya/botrix](https://github.com/itsme-cuya/botrix) |
-| Unduhan & changelog | [GitHub Releases](https://github.com/itsme-cuya/botrix/releases) |
-| Laporan masalah | [GitHub Issues](https://github.com/itsme-cuya/botrix/issues) |
+Hanya melalui [GitHub Releases BOTRIX](https://github.com/itsme-cuya/botrix/releases).
+</details>
+
+## 🔗 Tautan resmi
+
+- 📦 [Unduhan & changelog](https://github.com/itsme-cuya/botrix/releases)
+- 🏠 [Repository publik](https://github.com/itsme-cuya/botrix)
+- 🐞 [Laporkan masalah](https://github.com/itsme-cuya/botrix/issues)
 
 ---
 
 <div align="center">
 
-**BOTRIX** · Android WhatsApp Automation
+## 👨‍💻 PENGEMBANG
+
+# SURYA ALFARIZKY - B.LAMPUNG
+
+**Independent Developer · BOTRIX Project**
 
 *Dibangun dan dikembangkan secara independen.*
 
-WhatsApp adalah merek dagang milik Meta Platforms, Inc. BOTRIX bukan produk Meta atau WhatsApp.
+<sub>WhatsApp adalah merek dagang milik Meta Platforms, Inc. BOTRIX bukan produk resmi atau afiliasi Meta/WhatsApp.</sub>
 
 </div>
