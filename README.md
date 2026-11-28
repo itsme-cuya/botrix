@@ -10,7 +10,7 @@
 
 Kelola bot, atur fitur, dan pantau aktivitas melalui aplikasi BOTRIX dan dashboard lokal.
 
-[🚀 UNDUH BOTRIX](https://github.com/itsme-cuya/botrix/releases) · [📖 Panduan](#-cara-menggunakan) · [🐞 Bantuan](https://github.com/itsme-cuya/botrix/issues)
+[🚀 UNDUH BOTRIX](https://github.com/itsme-cuya/botrix/releases) · [📖 Panduan](#-cara-menggunakan) · [🐞 Bantuan](https://wa.me/628172300004)
 
 </div>
 
@@ -154,7 +154,7 @@ Hanya melalui [GitHub Releases BOTRIX](https://github.com/itsme-cuya/botrix/rele
 
 ## 👨‍💻 PENGEMBANG
 
-# SURYA ALFARIZKY - B.LAMPUNG
+# SURYA ALFARIZKY - BANDAR LAMPUNG,INDONESIA
 
 **Independent Developer · BOTRIX Project**
 
