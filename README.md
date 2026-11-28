@@ -10,7 +10,7 @@
 
 Kelola bot, atur fitur, dan pantau aktivitas melalui aplikasi BOTRIX dan dashboard lokal.
 
-[🚀 UNDUH BOTRIX](https://github.com/itsme-cuya/botrix/releases) · [📖 Panduan](#-cara-menggunakan) · [🐞 Bantuan](https://wa.me/628172300004)
+[🚀 UNDUH BOTRIX](https://github.com/itsme-cuya/botrix/releases) · [📝 Changelog](CHANGELOG.md) · [📖 Panduan](#-cara-menggunakan) · [🐞 Bantuan](https://wa.me/628172300004)
 
 </div>
 
@@ -144,7 +144,8 @@ Hanya melalui [GitHub Releases BOTRIX](https://github.com/itsme-cuya/botrix/rele
 
 ## 🔗 Tautan resmi
 
-- 📦 [Unduhan & changelog](https://github.com/itsme-cuya/botrix/releases)
+- 📦 [Unduhan](https://github.com/itsme-cuya/botrix/releases)
+- 📝 [Changelog](CHANGELOG.md)
 - 🏠 [Repository publik](https://github.com/itsme-cuya/botrix)
 - 🐞 [Laporkan masalah](https://github.com/itsme-cuya/botrix/issues)
 
