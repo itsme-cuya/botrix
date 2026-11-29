@@ -1,52 +1,50 @@
 <div align="center">
 
-# 🎨 BOTRIX · CHANGELOG
+# 📝 BOTRIX · CHANGELOG
 
 <img src="assets/botrix-banner.svg" alt="BOTRIX" width="100%" />
 
-![Status](https://img.shields.io/badge/STATUS-UNRELEASED%20PREVIEW-orange?style=for-the-badge)
+![Release](https://img.shields.io/badge/v1.0.1-PRE--RELEASE-orange?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Project](https://img.shields.io/badge/PROJECT-BOTRIX-172A24?style=for-the-badge)
 
-**Catatan perubahan resmi BOTRIX**
+**Catatan perubahan untuk pengguna BOTRIX**
 
 </div>
 
 ---
 
-> 🚧 **PREVIEW — BELUM DIRILIS**
->
-> Dokumen ini merangkum peningkatan yang sedang dipersiapkan untuk rilis publik berikutnya. Fitur di bawah belum boleh dianggap tersedia pada APK publik sampai proses review, pengujian, dan penerbitan selesai.
+## 🚀 v1.0.1 — Public Pre-release
 
-## ✨ Berikutnya · Peningkatan yang dipersiapkan
+**Transisi identitas dari BOTCUYA ke BOTRIX.**
 
-| Area | Ringkasan |
-|---|---|
-| 🛡️ **Keamanan broadcast** | Verifikasi pengumuman jarak jauh menggunakan tanda tangan digital Ed25519 dan trust key yang terikat fingerprint. |
-| 🔔 **Notifikasi sekali kirim** | Pencegahan notifikasi duplikat secara persisten berdasarkan ID unik; perubahan isi dengan ID yang sama tidak memicu pengiriman ulang. |
-| 📡 **Remote information** | Integrasi feed informasi aplikasi dari repository dengan validasi data sebelum ditampilkan. |
-| 🧰 **Remote Config Worker** | Penguatan validasi konfigurasi, batas ukuran data, dan perilaku gagal-aman (*fail closed*). |
-| 📚 **Dokumentasi** | Panduan penggunaan, keamanan, backup, serta kesiapan pembaruan dibuat lebih jelas. |
+### ✨ Perubahan utama
 
-## 🔍 Catatan kualitas
+- 🆕 **Identitas BOTRIX** — nama dan identitas aplikasi diperbarui menjadi BOTRIX.
+- 📱 **Identitas paket Android** — aplikasi menggunakan package name `com.botrix.app`.
+- 👥 **Administrasi grup lebih lengkap** — perintah untuk mengelola anggota, peran admin, akses grup, tautan undangan, deskripsi, dan nama grup.
+- 🎮 **Mini-games di chat** — tambahan permainan dan interaksi ringan melalui perintah bot.
+- 🧰 **Utilitas tambahan** — perintah informasi, teks, jaringan, dan bantuan.
+- 📥 **Pencarian dan pengunduhan media** — penambahan perintah pencarian TikTok serta pemutaran/pengunduhan media yang didukung.
+- 🛡️ **Penanganan pesan edit** — peningkatan deteksi pesan yang diedit pada beberapa struktur pesan WhatsApp.
 
-- 🔐 Kunci privat penandatanganan tidak disimpan di repository atau APK.
-- ♻️ Data aplikasi dan sesi WhatsApp harus tetap terjaga saat pembaruan normal.
-- 🧪 Perubahan wajib melewati pengujian Android dan Worker sebelum dinyatakan siap.
-- 📦 APK rilis harus diverifikasi terhadap package name, versi, SHA-256, dan sertifikat signing BOTRIX.
+### 🔧 Penyempurnaan
 
-## 📥 Unduhan
+- 📚 Pembaruan katalog perintah dan akses plugin.
+- 🎛️ Penyempurnaan dashboard dan pengelolaan fitur.
+- 🔐 Penyempurnaan validasi dan pemeriksaan keamanan aplikasi.
 
-Belum ada APK untuk catatan preview ini. Setelah rilis stabil diterbitkan, file APK dan changelog final akan tersedia di:
+### ⚠️ Hal yang perlu diketahui
 
-**[🚀 BOTRIX GitHub Releases](https://github.com/itsme-cuya/botrix/releases)**
+- Versi ini berstatus **pre-release** untuk pengujian publik; belum dinyatakan sebagai rilis stabil.
+- Penerimaan pesan masuk dan balasan otomatis dasar telah diuji pada Redmi Note 8 Pro dengan Android 13.
+- Fungsi stiker dan audio masih memiliki kendala pada pengujian perangkat.
+- Pengujian stabilitas setelah reboot dan penggunaan latar belakang jangka panjang belum lengkap.
+- Sebelum memperbarui, buat backup dan unduh APK hanya dari [GitHub Releases BOTRIX](https://github.com/itsme-cuya/botrix/releases).
 
 ---
 
-<div align="center">
+## ℹ️ Tentang catatan rilis
 
-**SURYA ALFARIZKY · Independent Developer**
+Changelog ini hanya memuat perubahan yang berdampak atau perlu diketahui pengguna. Detail internal build, struktur source, arsip runtime, token, kunci, dan kredensial tidak dicantumkan dalam dokumentasi publik.
 
-*BOTRIX — Android WhatsApp Automation*
-
-</div>
+Versi dan status rilis terbaru selalu tersedia di [GitHub Releases](https://github.com/itsme-cuya/botrix/releases).
