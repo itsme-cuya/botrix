@@ -1,114 +1,299 @@
-<div align="center"><!-- ═══════════════════════════════════════════════ --><!--                 BOTRIX HEADER                   --><!-- ═══════════════════════════════════════════════ --><img src="https://capsule-render.vercel.app/api?type=waving&color=0:08080C,35:230D1B,70:C21868,100:FF4FA3&height=240&section=header&text=BOTRIX&fontSize=82&fontColor=FFFFFF&fontAlignY=38&desc=SMART%20WHATSAPP%20AUTOMATION%20ECOSYSTEM&descSize=15&descAlignY=60&descColor=FFB5D8&animation=twinkling" width="100%" alt="BOTRIX Neon Pink Header"/><br/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2800&pause=900&color=FF4FA3&center=true&vCenter=true&width=800&height=80&lines=AUTOMATION+REDEFINED.;NATIVE+ANDROID+%2B+EMBEDDED+NODE.JS.;ENGINEERED+WITH+PRECISION.;BUILT+BY+SURYA+ALFARIZKY." alt="BOTRIX Typing Animation"/><br/>A powerful hybrid architecture. A smarter automation experience.
+<div align="center"><sub><b>SURYA ALFARIZKY</b>  ·  BANDAR LAMPUNG, INDONESIA 🇮🇩</sub>
 
-<br/><a href="https://github.com/itsme-cuya/botrix">
-<img src="https://img.shields.io/badge/PROJECT-BOTRIX-FF4FA3?style=for-the-badge&logo=android&logoColor=white" alt="BOTRIX"/>
-</a>
-<img src="https://img.shields.io/badge/PLATFORM-ANDROID-FF85BD?style=for-the-badge&logo=android&logoColor=black" alt="Android"/>
-<img src="https://img.shields.io/badge/ENGINE-NODE.JS-FF4FA3?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/ARCHITECTURE-HYBRID-C21868?style=for-the-badge&logo=probot&logoColor=white" alt="Hybrid Architecture"/><br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08060B,35:260D20,70:C21868,100:FF4FA3&height=230&section=header&text=BOTRIX&fontSize=88&fontColor=FFFFFF&fontAlignY=40&desc=WHATSAPP%20AUTOMATION%20FOR%20ANDROID&descSize=15&descAlignY=64&descColor=FFD0E7&animation=twinkling" width="100%" alt="BOTRIX Neon Pink Banner"/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2600&pause=800&color=FF4FA3&center=true&vCenter=true&width=850&height=55&lines=AUTOMATE.+MANAGE.+SIMPLIFY.;YOUR+ANDROID.+YOUR+AUTOMATION.;BUILT+WITH+PASSION+BY+SURYA+ALFARIZKY." alt="Animated BOTRIX tagline"/><p>
+<img src="https://img.shields.io/badge/PROJECT-BOTRIX-FF4FA3?style=for-the-badge&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/PLATFORM-ANDROID-FF85BD?style=for-the-badge&logo=android&logoColor=black"/>
+<img src="https://img.shields.io/badge/AUTOMATION-WHATSAPP-C21868?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/STATUS-PUBLIC%20PRE--RELEASE-9B59B6?style=for-the-badge"/>
+</p>A smarter way to manage WhatsApp automation directly from Android.
 
-<a href="#-about-botrix">ABOUT</a> •
-<a href="#-core-features">FEATURES</a> •
-<a href="#-system-architecture">ARCHITECTURE</a> •
-<a href="#-technology-stack">TECH STACK</a> •
-<a href="#-developer">DEVELOPER</a>
+"⬇️ DOWNLOAD" (https://github.com/itsme-cuya/botrix/releases) · "📖 DOCUMENTATION" (#-explore-botrix) · "📝 CHANGELOG" (CHANGELOG.md) · "🐛 REPORT BUG" (https://github.com/itsme-cuya/botrix/issues)
 
 </div>---
 
-◈ ABOUT BOTRIX
+◈ 01 — ABOUT BOTRIX
 
-BOTRIX is a hybrid Android-based WhatsApp automation ecosystem designed to bring together native mobile performance, an embedded JavaScript runtime, and remotely managed security policies in one integrated application.
+BOTRIX adalah proyek aplikasi Android untuk menjalankan dan mengelola automasi WhatsApp melalui satu aplikasi dengan dashboard lokal yang dapat diakses dari perangkat.
 
-Rather than relying entirely on a traditional scripting environment, BOTRIX combines native Android components with an embedded Node.js engine, creating a foundation for automation, media processing, and extensible command execution.
+BOTRIX dikembangkan untuk menghadirkan pengalaman pengelolaan bot yang lebih praktis: mulai dari menjalankan automasi pesan, mengelola grup, menggunakan utilitas percakapan, hingga mengakses fitur tambahan melalui sistem perintah.
 
-Built around a modular architecture, BOTRIX aims to deliver a more integrated, efficient, and manageable automation experience directly from an Android device.
+BOTRIX merupakan kelanjutan dan pengembangan identitas baru dari proyek BOTCUYA, dengan identitas aplikasi dan pengalaman pengelolaan yang dikembangkan lebih lanjut.
 
-✦ Project Philosophy
+«✦ PROJECT VISION: Bringing useful WhatsApp automation tools into one Android-based experience.»
 
-Principle| Description
-Native Performance| Android-native components handle application lifecycle and background services.
-Hybrid Architecture| Kotlin, JNI, and embedded Node.js work together as one ecosystem.
-Modular Automation| A command router and plugin-oriented structure organize automation capabilities.
-Security First| Self-mode restrictions and signed remote policies are part of the system design.
-Integrated Media| Media processing components provide downloader and FFmpeg integration.
+<div align="center">⚡ SIMPLE| 🧩 MODULAR| 📱 ANDROID
+Penggunaan melalui perintah| Kumpulan fitur dan utilitas| Berjalan dari aplikasi Android
+
+</div>◈ 02 — EXPLORE BOTRIX
+
+<div align="center">SECTION| DESCRIPTION
+"✨ Features" (#-03--features--what-can-botrix-do)| Mengenal fitur dan kegunaannya
+"📲 Getting Started" (#-04--getting-started)| Instalasi dan langkah pertama
+"🎛️ Dashboard" (#-05--local-dashboard)| Mengakses dashboard BOTRIX
+"💬 Using BOTRIX" (#-06--how-to-use-botrix)| Alur penggunaan dan perintah
+"🔄 Updates" (#-07--how-to-update)| Memperbarui aplikasi dengan aman
+"🛡️ Security" (#-08--security--privacy)| Keamanan akun dan data
+"❓ FAQ" (#-09--faq--troubleshooting)| Pertanyaan dan kendala umum
+"🏗️ Architecture" (#-10--system-architecture)| Gambaran teknologi BOTRIX
+"👨‍💻 Developer" (#-11--developer)| Identitas pengembang
+
+</div>---
+
+◈ 03 — FEATURES / WHAT CAN BOTRIX DO?
+
+BOTRIX menggabungkan beberapa kelompok fitur dalam satu aplikasi. Berikut gambaran fungsi dan cara penggunaannya.
+
+🤖 A. WhatsApp Automation
+
+FEATURE| FUNCTION| HOW TO USE
+Automatic Replies| Menjalankan respons otomatis sesuai fitur yang tersedia.| Hubungkan akun WhatsApp, lalu gunakan fitur automasi yang tersedia.
+Message Handling| Mendukung penanganan pesan dan struktur pesan tertentu.| Gunakan fitur terkait melalui sistem perintah BOTRIX.
+Command System| Menjalankan fungsi bot melalui perintah chat.| Kirim perintah yang didukung ke chat bot.
+
+👥 B. Group Administration
+
+FEATURE| FUNCTION| HOW TO USE
+Member Management| Mengelola anggota grup melalui perintah yang tersedia.| Jalankan perintah administrasi grup pada grup yang dikelola bot.
+Admin Management| Mendukung pengelolaan peran admin.| Gunakan perintah admin yang tersedia.
+Group Settings| Mengelola pengaturan grup tertentu.| Gunakan perintah pengaturan grup yang didukung.
+Invite & Group Info| Utilitas terkait tautan undangan dan informasi grup.| Jalankan perintah terkait pada grup.
+
+🧰 C. Utilities & Mini-Games
+
+FEATURE| FUNCTION| HOW TO USE
+Information Tools| Menyediakan utilitas informasi.| Pilih perintah informasi yang tersedia.
+Text Utilities| Membantu pemrosesan teks melalui perintah bot.| Kirim perintah utilitas teks.
+Network Utilities| Kumpulan utilitas terkait jaringan.| Gunakan perintah jaringan yang tersedia.
+Mini-Games| Permainan ringan berbasis chat.| Jalankan perintah permainan yang didukung.
+
+📥 D. Media & Downloader
+
+FEATURE| FUNCTION| HOW TO USE
+Media Search| Mendukung pencarian media pada layanan yang tersedia.| Gunakan perintah pencarian media yang didukung.
+Media Download| Mendukung pengunduhan media tertentu.| Ikuti format perintah downloader yang tersedia.
+Audio & Media Tools| Komponen pendukung pemrosesan media.| Ketersediaan bergantung pada versi dan kondisi perangkat.
+Sticker Tools| Fitur terkait pemrosesan stiker.| Gunakan perintah stiker yang tersedia.
+
+📢 E. Application Information
+
+FEATURE| FUNCTION| HOW TO USE
+App Information| Area informasi aplikasi BOTRIX.| Periksa informasi yang ditampilkan aplikasi.
+Announcements| Area pengumuman jika layanan terkait sedang aktif.| Buka informasi yang tersedia di aplikasi.
+Release Updates| Informasi versi dan pembaruan aplikasi.| Periksa halaman GitHub Releases dan changelog.
+
+<sub>⚠️ Ketersediaan setiap fitur dapat berbeda antarversi, konfigurasi, layanan, dan kondisi perangkat. Tidak semua fitur dijamin aktif pada setiap build.</sub>
 
 ---
 
-◈ CORE FEATURES
+◈ 04 — GETTING STARTED
 
-BOTRIX is built around several integrated components.
+📋 Requirements
 
-01 — WhatsApp Automation Engine
+REQUIREMENT| DESCRIPTION
+Device| Smartphone Android
+Application| BOTRIX APK dari repository resmi
+WhatsApp| Akun WhatsApp yang akan ditautkan
+Internet| Koneksi internet untuk layanan WhatsApp dan fitur online
+Browser| Browser Android untuk membuka dashboard lokal
 
-A modular automation foundation powered by an embedded Node.js runtime.
+① Download BOTRIX
 
-- Command routing architecture.
-- Plugin-oriented command organization.
-- Centralized self-mode execution gate.
-- Background automation service integration.
+<div align="center">""DOWNLOAD BOTRIX" (https://img.shields.io/badge/⬇%20DOWNLOAD%20BOTRIX-GITHUB%20RELEASES-FF4FA3?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/itsme-cuya/botrix/releases)
 
-02 — Self-Mode Protection
+</div>1. Buka halaman GitHub Releases.
+2. Pilih versi yang ingin digunakan.
+3. Periksa apakah versi tersebut berstatus pre-release atau stable.
+4. Unduh file APK yang tersedia.
+5. Instal APK melalui Android.
 
-A dedicated control layer designed to regulate automation behavior.
+«🔎 Pastikan file berasal dari repository resmi BOTRIX. Jangan mengunduh APK dari sumber yang tidak dikenal.»
 
-- Centralized Self-Mode Gate.
-- Control policy integration.
-- Fail-closed security approach.
-- Restricted execution when policy validation does not permit operation.
+② Install the Application
 
-03 — Media & Downloader Integration
+1. Buka file APK yang telah diunduh.
+2. Ikuti proses instalasi Android.
+3. Jika Android meminta izin instalasi dari sumber tersebut, pastikan sumber APK benar sebelum melanjutkan.
+4. Buka BOTRIX setelah instalasi selesai.
 
-Integrated media-related components designed to expand the application's capabilities.
+③ Connect WhatsApp
 
-- YouTube-DLP integration.
-- FFmpeg processing bridge.
-- Media downloading architecture.
-- Sticker-related processing components.
+1. Buka BOTRIX.
+2. Ikuti alur penautan akun yang disediakan aplikasi.
+3. Selesaikan proses penautan sesuai instruksi di layar.
+4. Tunggu sampai akun berhasil terhubung.
+5. Uji fungsi dasar bot melalui chat.
 
-04 — Advanced Message Utilities
-
-Additional message-related components included in the project architecture.
-
-- Anti-delete component.
-- View-once handling component.
-- Audit-related functionality.
-
-Actual feature availability may depend on the current implementation and configuration.
-
-05 — Remote Policy & Configuration
-
-A remote management foundation built around Cloudflare Workers.
-
-- Signed remote control policy.
-- Cryptographic policy verification.
-- Release and remote configuration integration.
-- Centralized policy delivery architecture.
+🔐 Penting: Jangan pernah membagikan QR penautan, OTP, kode verifikasi, atau kode pairing kepada orang lain.
 
 ---
 
-◈ SYSTEM ARCHITECTURE
+◈ 05 — LOCAL DASHBOARD
 
-BOTRIX uses a hybrid architecture consisting of three major layers.
+BOTRIX menyediakan dashboard lokal untuk membantu pengguna mengakses pengelolaan aplikasi melalui browser pada perangkat yang menjalankan BOTRIX.
+
+🚀 Cara Membuka Dashboard
+
+<div align="center"><img src="assets/botrix-whatsapp-flow.svg" width="100%" alt="BOTRIX WhatsApp Workflow"/></div>Ikuti langkah berikut:
+
+STEP| ACTION| EXPLANATION
+01| Buka WhatsApp| Gunakan akun yang sudah ditautkan ke BOTRIX.
+02| Buka chat bot| Masuk ke percakapan bot yang terhubung.
+03| Kirim "#dasbor"| Ketik perintah tersebut dan kirim sebagai pesan.
+04| Terima informasi akses| BOTRIX memberikan informasi akses dashboard lokal.
+05| Buka browser| Akses alamat dashboard dari perangkat Android yang sama.
+06| Masukkan token| Gunakan token akses yang diberikan BOTRIX jika diminta.
+
+<details>
+<summary><b>💡 Tips Menggunakan Dashboard</b></summary>- Pastikan BOTRIX sedang berjalan.
+- Gunakan browser pada perangkat Android yang menjalankan BOTRIX.
+- Jangan membagikan alamat akses privat atau token dashboard.
+- Jika dashboard tidak terbuka, periksa koneksi lokal dan status layanan BOTRIX.
+- Jangan menganggap alamat dashboard dapat diakses dari jaringan publik.
+
+</details>---
+
+◈ 06 — HOW TO USE BOTRIX
+
+Berikut alur penggunaan dasar setelah aplikasi berhasil dipasang dan akun WhatsApp ditautkan.
+
+🔄 Basic Workflow
+
+┌─────────────────────────────┐
+│       INSTALL BOTRIX        │
+└──────────────┬──────────────┘
+               ▼
+┌─────────────────────────────┐
+│      OPEN APPLICATION       │
+└──────────────┬──────────────┘
+               ▼
+┌─────────────────────────────┐
+│     CONNECT WHATSAPP        │
+└──────────────┬──────────────┘
+               ▼
+┌─────────────────────────────┐
+│      TEST BOT RESPONSE      │
+└──────────────┬──────────────┘
+               ▼
+┌─────────────────────────────┐
+│      USE BOT COMMANDS       │
+└──────────────┬──────────────┘
+               ▼
+┌─────────────────────────────┐
+│      OPEN #dasbor           │
+└─────────────────────────────┘
+
+💬 Command Usage
+
+COMMAND / ACTION| PURPOSE| EXAMPLE
+Dashboard Access| Meminta informasi akses dashboard| "#dasbor"
+Group Commands| Mengakses utilitas administrasi grup| Gunakan command grup yang tersedia
+Utility Commands| Menggunakan fitur utilitas| Gunakan command utilitas yang tersedia
+Mini-Game Commands| Menjalankan permainan chat| Gunakan command permainan yang tersedia
+Downloader Commands| Mengakses fitur pencarian atau unduhan| Gunakan command downloader yang tersedia
+
+Catatan: "#dasbor" merupakan contoh perintah yang didokumentasikan secara spesifik. Untuk perintah lainnya, gunakan daftar bantuan atau katalog perintah yang tersedia di aplikasi. Format dan nama command dapat berubah mengikuti versi BOTRIX.
+
+---
+
+◈ 07 — HOW TO UPDATE
+
+Jaga data dan sesi WhatsApp tetap aman ketika memperbarui BOTRIX.
+
+STEP| WHAT TO DO| WHY IT MATTERS
+01| Buka GitHub Releases| Memastikan sumber pembaruan resmi.
+02| Baca changelog| Mengetahui perubahan versi tujuan.
+03| Buat backup| Mengurangi risiko kehilangan data.
+04| Unduh APK terbaru| Mendapatkan build yang sesuai.
+05| Instal pembaruan| Memperbarui aplikasi.
+06| Uji fungsi utama| Memastikan aplikasi berjalan dengan baik.
+
+<details>
+<summary><b>⚠️ Hal yang Harus Dihindari Saat Update</b></summary>- Jangan menghapus data aplikasi untuk pembaruan rutin.
+- Jangan melakukan uninstall sebelum memastikan backup tersedia dan dapat dipulihkan.
+- Jangan memasang APK dari sumber yang tidak dikenal.
+- Jangan mengabaikan informasi kompatibilitas dan status rilis.
+
+</details>"📦 Lihat BOTRIX Releases" (https://github.com/itsme-cuya/botrix/releases) · "📝 Baca Changelog" (CHANGELOG.md)
+
+---
+
+◈ 08 — SECURITY & PRIVACY
+
+Keamanan akun dan data pengguna merupakan hal penting ketika menjalankan aplikasi automasi WhatsApp.
+
+SECURITY AREA| RECOMMENDATION
+WhatsApp Account| Jangan bagikan OTP, QR, atau kode penautan.
+Dashboard| Jaga kerahasiaan token akses dashboard.
+Backup| Simpan backup di tempat aman dan terpisah.
+APK| Unduh hanya dari repository resmi.
+Logs| Hapus informasi sensitif sebelum membagikan log.
+Credentials| Jangan unggah private key, keystore, token, atau kredensial ke issue publik.
+
+🛡️ User Safety Checklist
+
+- [ ] APK berasal dari repository resmi.
+- [ ] Akun WhatsApp ditautkan melalui alur aplikasi.
+- [ ] Token dashboard tidak dibagikan.
+- [ ] Backup penting disimpan di lokasi aman.
+- [ ] Data pribadi tidak disertakan dalam laporan bug.
+
+---
+
+◈ 09 — FAQ & TROUBLESHOOTING
+
+<details>
+<summary><b>❓ BOTRIX tidak merespons pesan. Apa yang harus dilakukan?</b></summary>1. Periksa apakah akun WhatsApp masih tertaut.
+2. Pastikan koneksi internet tersedia.
+3. Periksa apakah layanan BOTRIX sedang berjalan.
+4. Coba ulangi pengujian dengan pesan sederhana.
+5. Jika masih bermasalah, laporkan melalui GitHub Issues dengan informasi versi dan perangkat.
+
+</details><details>
+<summary><b>❓ Dashboard tidak bisa dibuka.</b></summary>1. Pastikan BOTRIX sedang berjalan.
+2. Kirim "#dasbor" melalui chat bot yang sudah terhubung.
+3. Gunakan informasi akses terbaru yang diberikan.
+4. Buka dashboard dari browser pada perangkat Android yang sama.
+5. Periksa token jika dashboard memintanya.
+
+</details><details>
+<summary><b>❓ Apakah BOTRIX bisa digunakan dari semua perangkat Android?</b></summary>Kompatibilitas bergantung pada versi Android, perangkat, dan komponen aplikasi. Tidak semua fitur dijamin berjalan identik pada setiap perangkat.
+
+</details><details>
+<summary><b>❓ Apakah semua fitur selalu tersedia?</b></summary>Tidak selalu. Beberapa fitur bergantung pada versi aplikasi, konfigurasi, layanan eksternal, dan kondisi perangkat.
+
+</details><details>
+<summary><b>❓ Apakah aman memperbarui BOTRIX?</b></summary>Ikuti prosedur pembaruan, baca changelog, dan buat backup terlebih dahulu. Hindari uninstall atau penghapusan data untuk pembaruan rutin.
+
+</details><details>
+<summary><b>❓ Bagaimana cara melaporkan bug?</b></summary>Buka "GitHub Issues" (https://github.com/itsme-cuya/botrix/issues), lalu sertakan versi aplikasi, versi Android, model perangkat, dan langkah untuk mereproduksi masalah. Jangan sertakan token, OTP, isi chat pribadi, atau data sensitif.
+
+</details>---
+
+◈ 10 — SYSTEM ARCHITECTURE
+
+BOTRIX dikembangkan dengan pendekatan arsitektur hybrid yang menggabungkan komponen Android native dan runtime JavaScript tertanam.
+
+🧩 Architecture Overview
 
 flowchart TB
     subgraph ANDROID["ANDROID NATIVE HOST"]
         UI["MainActivity / WebView Dashboard"]
-        SEC["ControlPolicy / AiSecretStore"]
+        SEC["Control Policy / Security Layer"]
         SVC["BotService / Foreground Service"]
-        MEDIA["YtDlpBridge / FFmpeg"]
+        MEDIA["Media Bridge / FFmpeg"]
     end
 
     subgraph ENGINE["EMBEDDED NODE.JS ENGINE"]
-        GATE["Central Self-Mode Gate"]
+        GATE["Self-Mode Gate"]
         ROUTER["Command Router"]
         PLUGINS["Plugin System"]
         UTIL["Media / Sticker Utilities"]
         GUARD["Message Utilities / Audit"]
     end
 
-    subgraph CLOUD["CLOUD INFRASTRUCTURE"]
+    subgraph CLOUD["REMOTE INFRASTRUCTURE"]
         WORKER["Cloudflare Workers"]
-        POLICY["Signed Control Policy"]
+        POLICY["Remote Control Policy"]
         CONFIG["Release / Remote Config"]
     end
 
@@ -129,74 +314,72 @@ flowchart TB
     style ENGINE fill:#170D1A,stroke:#FF85BD,color:#FFFFFF
     style CLOUD fill:#200D19,stroke:#C21868,color:#FFFFFF
 
-Architecture Breakdown
+⚙️ Technology Stack
 
-Layer| Technology| Responsibility
-Android Host| Kotlin| Native application and service lifecycle
-Native Bridge| C++ / JNI| Native integration layer
-Dashboard| WebView| Application interface
-Automation Engine| Embedded Node.js| Command execution and automation runtime
-Media Processing| YT-DLP / FFmpeg| Media-related processing integration
-Remote Infrastructure| Cloudflare Workers| Remote policy and configuration delivery
-
----
-
-◈ TECHNOLOGY STACK
-
-<div align="center"><img src="https://skillicons.dev/icons?i=kotlin,cpp,nodejs,android,cloudflare,js,git,github&theme=dark" alt="Technology Stack"/><br/><br/>
-
-Technology| Role
+<div align="center"><img src="https://skillicons.dev/icons?i=kotlin,cpp,nodejs,android,cloudflare,js,git,github&theme=dark" alt="BOTRIX Technology Stack"/></div>TECHNOLOGY| ROLE
 Kotlin| Native Android development
 C++ / JNI| Native integration
 Node.js| Embedded JavaScript runtime
 WebView| Dashboard interface
-FFmpeg| Media processing
-YT-DLP| Media downloader integration
+FFmpeg| Media processing integration
+YT-DLP| Downloader integration
 Cloudflare Workers| Remote infrastructure
 GitHub| Source code management
 
-</div>---
+---
 
-◈ PROJECT IDENTITY
+◈ 11 — DEVELOPER
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:100813,50:541338,100:FF4FA3&height=110&section=header&text=ENGINEERED%20FOR%20AUTOMATION&fontSize=23&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Project Identity"/>Not just automation. An integrated ecosystem.
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:09070D,50:42112F,100:FF4FA3&height=115&text=SURYA%20ALFARIZKY&fontSize=36&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Developer Surya Alfarizky"/>SURYA ALFARIZKY
 
-BOTRIX represents an approach to building Android-based automation through native engineering, modular software architecture, and security-conscious system design.
-
-</div>---
-
-◈ DEVELOPER
-
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:08080C,50:3A1029,100:FF4FA3&height=120&text=SURYA%20ALFARIZKY&fontSize=36&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Developer Banner"/>SURYA ALFARIZKY
-
-SOFTWARE DEVELOPER • PROJECT CREATOR
+SOFTWARE DEVELOPER · PROJECT CREATOR
 
 📍 BANDAR LAMPUNG, INDONESIA 🇮🇩
 
-Building ideas into functional technology.
+Turning ideas into technology, one project at a time.
 
-<br/><a href="https://github.com/itsme-cuya">
-<img src="https://img.shields.io/badge/GITHUB-itsme--cuya-FF4FA3?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
-</a><a href="https://github.com/itsme-cuya/botrix">
-<img src="https://img.shields.io/badge/REPOSITORY-BOTRIX-C21868?style=for-the-badge&logo=github&logoColor=white" alt="BOTRIX Repository"/>
-</a><br/><br/>
+🌐 CONNECT WITH ME
 
-DESIGNED & DEVELOPED BY
+<a href="https://github.com/itsme-cuya">
+<img src="https://img.shields.io/badge/GITHUB-@itsme--cuya-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://instagram.com/itsme.cuya">
+<img src="https://img.shields.io/badge/INSTAGRAM-@itsme.cuya-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+<a href="https://www.tiktok.com/@itsme.cuya">
+<img src="https://img.shields.io/badge/TIKTOK-@itsme.cuya-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+</a>
+<a href="https://www.youtube.com/@ADMIN.PAPSKY">
+<img src="https://img.shields.io/badge/YOUTUBE-@ADMIN.PAPSKY-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+</a>
+<a href="https://wa.me/628172300004">
+<img src="https://img.shields.io/badge/WHATSAPP-CONTACT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>🚀 PROJECT
+
+<a href="https://github.com/itsme-cuya/botrix">
+<img src="https://img.shields.io/badge/EXPLORE-BOTRIX-C21868?style=for-the-badge&logo=github&logoColor=white" alt="Explore BOTRIX"/>
+</a>DESIGNED & DEVELOPED BY
 
 "SURYA ALFARIZKY"
 
-<sub>Bandar Lampung, Indonesia</sub>
+<sub>Bandar Lampung, Indonesia 🇮🇩</sub>
 
 </div>---
 
-◈ REPOSITORY
+◈ 12 — DISCLAIMER
 
-<div align="center"><a href="https://github.com/itsme-cuya/botrix">
-<img src="https://img.shields.io/badge/EXPLORE-BOTRIX%20SOURCE%20CODE-FF4FA3?style=for-the-badge&logo=github&logoColor=white" alt="Explore BOTRIX"/>
-</a><br/><br/>
+BOTRIX merupakan proyek independen untuk automasi WhatsApp. BOTRIX tidak berafiliasi, disponsori, atau didukung secara resmi oleh WhatsApp maupun Meta Platforms, Inc.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4FA3,50:3A1029,100:08080C&height=120&section=footer&animation=twinkling" width="100%" alt="BOTRIX Footer"/>BOTRIX — ENGINEERED WITH PURPOSE. BUILT FOR POSSIBILITIES.
+WhatsApp merupakan merek dagang milik Meta Platforms, Inc. Pengguna bertanggung jawab atas penggunaan aplikasi dan kepatuhan terhadap ketentuan layanan yang berlaku.
 
-<sub>© Surya Alfarizky • Bandar Lampung, Indonesia</sub>
+---
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4FA3,45:C21868,100:08060B&height=140&section=footer&animation=twinkling" width="100%" alt="BOTRIX Neon Footer"/>✦ BOTRIX
+
+AUTOMATION · INNOVATION · DEVELOPMENT
+
+<sub>Built with purpose by <b>SURYA ALFARIZKY</b></sub>
+
+<sub>© BOTRIX · Bandar Lampung, Indonesia 🇮🇩</sub>
 
 </div>
